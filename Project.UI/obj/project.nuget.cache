@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "IQWaV843CuI=",
+  "dgSpecHash": "8haqyN5CfTg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\vishw\\source\\repos\\CleanArchitecture\\Project.UI\\Project.UI.csproj",
+  "projectFilePath": "C:\\Users\\vishw\\source\\repos\\DotNetCoreCleanArchitecture\\Project.UI\\Project.UI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\vishw\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\vishw\\.nuget\\packages\\azure.core\\1.35.0\\azure.core.1.35.0.nupkg.sha512",

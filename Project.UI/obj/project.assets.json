@@ -12145,11 +12145,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\vishw\\source\\repos\\CleanArchitecture\\Project.UI\\Project.UI.csproj",
+      "projectUniqueName": "C:\\Users\\vishw\\source\\repos\\DotNetCoreCleanArchitecture\\Project.UI\\Project.UI.csproj",
       "projectName": "Project.UI",
-      "projectPath": "C:\\Users\\vishw\\source\\repos\\CleanArchitecture\\Project.UI\\Project.UI.csproj",
+      "projectPath": "C:\\Users\\vishw\\source\\repos\\DotNetCoreCleanArchitecture\\Project.UI\\Project.UI.csproj",
       "packagesPath": "C:\\Users\\vishw\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\vishw\\source\\repos\\CleanArchitecture\\Project.UI\\obj\\",
+      "outputPath": "C:\\Users\\vishw\\source\\repos\\DotNetCoreCleanArchitecture\\Project.UI\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\vishw\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -12167,11 +12167,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\vishw\\source\\repos\\CleanArchitecture\\Project.Core\\Project.Core.csproj": {
-              "projectPath": "C:\\Users\\vishw\\source\\repos\\CleanArchitecture\\Project.Core\\Project.Core.csproj"
+            "C:\\Users\\vishw\\source\\repos\\DotNetCoreCleanArchitecture\\Project.Core\\Project.Core.csproj": {
+              "projectPath": "C:\\Users\\vishw\\source\\repos\\DotNetCoreCleanArchitecture\\Project.Core\\Project.Core.csproj"
             },
-            "C:\\Users\\vishw\\source\\repos\\CleanArchitecture\\Project.Infrastructure\\Project.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\vishw\\source\\repos\\CleanArchitecture\\Project.Infrastructure\\Project.Infrastructure.csproj"
+            "C:\\Users\\vishw\\source\\repos\\DotNetCoreCleanArchitecture\\Project.Infrastructure\\Project.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\vishw\\source\\repos\\DotNetCoreCleanArchitecture\\Project.Infrastructure\\Project.Infrastructure.csproj"
             }
           }
         }
