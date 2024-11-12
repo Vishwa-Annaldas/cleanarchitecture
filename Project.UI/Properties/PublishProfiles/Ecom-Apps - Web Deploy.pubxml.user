@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <History>True|2024-11-12T06:09:59.1631803Z||;True|2024-11-12T11:38:32.9229226+05:30||;True|2024-11-12T11:35:51.3278043+05:30||;True|2024-11-12T11:05:42.2020648+05:30||;True|2024-10-23T11:30:48.7732334+05:30||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <AzureDBConnectionStrings Include="Data Source=azureecomdb.database.windows.net,1433;Initial Catalog=ecom;User ID=ecomadmin;Password=admin123%" />
+    <AzureDBConnectionStrings Include="REDACTED" />
+  </ItemGroup>
+</Project>
