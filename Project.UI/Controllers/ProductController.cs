@@ -48,6 +48,7 @@ namespace Project.UI.Controllers
         }
 
         //GET: ProductController
+        [HttpGet("IndexWithoutPagination")]
         public async Task<IActionResult> IndexWithoutPagination()
         {
             try
@@ -104,7 +105,7 @@ namespace Project.UI.Controllers
         }
 
         // POST: ProductController/Create
-        [HttpPost]
+        [HttpPost("Create")]
         public async Task<IActionResult> Create(ProductViewModel model)
         {
             if (ModelState.IsValid)
@@ -137,6 +138,7 @@ namespace Project.UI.Controllers
         }
 
         // GET: ProductController/Edit/5
+        [HttpPut("Edit{id}")]
         public async Task<IActionResult> Edit(int id)
         {
             try
