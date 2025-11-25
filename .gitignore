@@ -51,3 +51,6 @@ msbuild.wrn
 /Project.UnitTest/obj/project.assets.json
 /Project.UnitTest/obj/project.nuget.cache
 /Project.UnitTest/obj/Project.UnitTest.csproj.nuget.dgspec.json
+/Project.Core/obj/Project.Core.csproj.nuget.g.props
+/Project.UnitTest/obj/Project.UnitTest.csproj.nuget.g.props
+/Project.Infrastructure/obj/Project.Infrastructure.csproj.nuget.g.props
