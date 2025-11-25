@@ -138,7 +138,7 @@ namespace Project.UI.Controllers
         }
 
         // GET: ProductController/Edit/5
-        //[HttpPut("Edit")]
+        [HttpPut("Edit{id}")]
         public async Task<IActionResult> Edit(int id)
         {
             try
